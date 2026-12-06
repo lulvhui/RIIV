@@ -41,7 +41,14 @@ emotion_response: emotion reasoning text aligned with the response
 
 ## Data Access & Large Files
 
-The [full Part 1 feature set](features/part1/README.md) is available directly in this repository. It covers all 218 participants and 2,322 turns in NumPy archives, with the original train, validation, and test splits.
+The [full Part 1 feature set](features/part1/README.md) is available directly in this repository as NumPy archives, covering all 218 participants and 2,322 turns with the original train, validation, and test splits.
+
+The original annotation JSON and PINet feature PKL are available from Baidu Netdisk. Both files are included in the shared folder.
+
+Download link: https://pan.baidu.com/s/1n9CJqf-pLkGx1fs6ydYDPw
+
+Extraction code: `jjtg`
+
 Due to the large size of the full dataset and privacy considerations, we provide a sample subset via the link below.
 
 1. Sample 
@@ -56,11 +63,4 @@ Password:  bi2s
 The released feature subset is provided as: https://pan.baidu.com/s/1b0IXsUzn3K6KuZncXKGmJA?pwd=mh3s 
 
 Password:mh3s
-
-3. Full Dataset Request
-If you need the complete RIIV dataset (including all 218 videos and unmasked visual data) for academic research purposes, please contact us via email:
-
-Email: 20255227052@stu.suda.edu.cn
-
-
 
