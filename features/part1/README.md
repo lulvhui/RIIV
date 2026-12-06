@@ -8,8 +8,7 @@ This directory contains the full turn-level feature set for RIIV Part 1. It cove
 | Validation | 22 | 227 |
 | Test | 22 | 263 |
 
-The archives contain pre-extracted numeric features, split membership, one-based turn numbers, pseudonymous participant IDs, and the original five personality reference scores. Raw recordings, transcripts, and timestamps are omitted. The feature vectors come from the original feature extraction.
-
+The archives contain pre-extracted numeric features, split membership, one-based turn numbers, pseudonymous participant IDs, and the original five personality reference scores. 
 Each NumPy archive can be loaded with `allow_pickle=False`. The [manifest](manifest.json) lists the files in each split, their sizes and SHA-256 checksums, and the label order.
 
 | Array | Shape | Meaning |
