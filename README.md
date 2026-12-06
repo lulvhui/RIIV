@@ -40,6 +40,8 @@ emotion_response: emotion reasoning text aligned with the response
 
 
 ## Data Access & Large Files
+
+The [full Part 1 feature set](features/part1/README.md) is available directly in this repository. It covers all 218 participants and 2,322 turns in NumPy archives, with the original train, validation, and test splits.
 Due to the large size of the full dataset and privacy considerations, we provide a sample subset via the link below.
 
 1. Sample 
