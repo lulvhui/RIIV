@@ -39,28 +39,24 @@ time_a: answer timestamp
 emotion_response: emotion reasoning text aligned with the response
 
 
-## Data Access & Large Files
+## Data Access
 
-The [full Part 1 feature set](features/part1/README.md) is available directly in this repository as NumPy archives, covering all 218 participants and 2,322 turns with the original train, validation, and test splits.
+### Full feature set
 
-The original annotation JSON and PINet feature PKL are available from Baidu Netdisk. Both files are included in the shared folder.
+The complete pre-extracted Part 1 feature set is available directly in this repository in [features/part1](features/part1/README.md). It covers all 218 participants and 2,322 turns, with the original participant-disjoint train, validation, and test splits. It includes text, acoustic, visual/face feature vectors, and Big Five reference labels. These feature files can be downloaded without an application.
 
-Download link: https://pan.baidu.com/s/1n9CJqf-pLkGx1fs6ydYDPw
+### Request access to the original data
 
-Extraction code: `jjtg`
+The original RIIV recordings and associated source data are available by application for non-commercial academic research.
 
-Due to the large size of the full dataset and privacy considerations, we provide a sample subset via the link below.
+1. Download and complete the [RIIV Original Data Use Application Form](RIIV%E5%8E%9F%E5%A7%8B%E6%95%B0%E6%8D%AE%E4%BD%BF%E7%94%A8%E7%94%B3%E8%AF%B7%E8%A1%A8.md).
+2. Include your institutional email, research project and intended use. Sign and date the form.
+3. Email the completed application to [20255227052@stu.suda.edu.cn](mailto:20255227052@stu.suda.edu.cn).
 
-1. Sample 
-The external link contains a sample of the RIIV dataset. For privacy protection, the faces of the subjects in these sample videos have been blurred.
+After the application is reviewed, the original-data download link and extraction code will be sent to the applicant. The original-data download link is not published in this repository.
 
-Link:  https://pan.baidu.com/s/1EFU_pA1j8CBNcxuGeeFQjQ?pwd=bi2s 
+Applicants must use the data only for the non-commercial academic research described in the application, cite the RIIV paper, protect participant privacy, and not transfer, sell, or publicly upload the original data. The application form contains the complete terms.
 
-Password:  bi2s 
+### Sample videos
 
-2. Feature file
-   
-The released feature subset is provided as: https://pan.baidu.com/s/1b0IXsUzn3K6KuZncXKGmJA?pwd=mh3s 
-
-Password:mh3s
-
+A face-blurred sample subset is available from [Baidu Netdisk](https://pan.baidu.com/s/1EFU_pA1j8CBNcxuGeeFQjQ). Extraction code: `bi2s`.
