@@ -56,7 +56,4 @@ The original RIIV recordings and associated source data are available by applica
 After the application is reviewed, the original-data download link and extraction code will be sent to the applicant. The original-data download link is not published in this repository.
 
 Applicants must use the data only for the non-commercial academic research described in the application, cite the RIIV paper, protect participant privacy, and not transfer, sell, or publicly upload the original data. The application form contains the complete terms.
-
-### Sample videos
-
-A face-blurred sample subset is available from [Baidu Netdisk](https://pan.baidu.com/s/1EFU_pA1j8CBNcxuGeeFQjQ). Extraction code: `bi2s`.
+\n
